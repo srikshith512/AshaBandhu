@@ -1,4 +1,4 @@
-<<<<<<< HEAD
+
 # ASHA Bandhu
 
 A Flutter-based offline-first health application for ASHA workers and PHC staff, designed to digitize rural healthcare delivery with advanced features like voice-based form filling, OCR auto-fetch, and AI-driven priority alerts.
